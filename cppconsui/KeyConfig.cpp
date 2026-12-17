@@ -128,6 +128,19 @@ void KeyConfig::loadDefaultKeyConfig()
   bindKey("textentry", "backspace", "Backspace");
 
   bindKey("textentry", "delete-word-end", "Ctrl-Delete");
+
+  // Bash/readline-style bindings.
+  bindKey("textentry", "cursor-left", "Ctrl-b");
+  bindKey("textentry", "cursor-right", "Ctrl-f");
+  bindKey("textentry", "cursor-left-word", "Alt-b");
+  bindKey("textentry", "cursor-right-word", "Alt-f");
+  bindKey("textentry", "cursor-begin", "Ctrl-a");
+  bindKey("textentry", "cursor-end", "Ctrl-e");
+  bindKey("textentry", "delete-word-begin", "Ctrl-w");
+  bindKey("textentry", "delete-word-end", "Alt-d");
+  bindKey("textentry", "delete-line-begin", "Ctrl-u");
+  bindKey("textentry", "delete-line-end", "Ctrl-k");
+
   /// @todo Enable toogle-overwrite bind.
   // bindKey("textentry", "toggle-overwrite", "Insert");
 
